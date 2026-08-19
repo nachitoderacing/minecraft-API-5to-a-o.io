@@ -1,0 +1,27 @@
+body {
+    margin: 0;
+    background-color: #7ec850;
+    font-family: 'Monocraft', sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-image: url(https://wallpapers.com/images/featured/pasto-de-minecraft-b3ruyee6ffjnguj2.jpg);
+}
+@font-face { 
+    font-family: 'Monocraft'; 
+    src: url('https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf') format('truetype'); 
+}
+.tarjeta img {
+    width: 128px;
+    height: 128px;
+    image-rendering: pixelated;
+}
+.tarjeta{
+    text-align: center;
+}
+#contenedorObjetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
